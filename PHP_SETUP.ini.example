@@ -1,0 +1,7 @@
+; Suggested PHP settings for local XAMPP / Apache deployment.
+; Merge into php.ini rather than renaming this file.
+file_uploads = On
+upload_max_filesize = 5M
+post_max_size = 60M
+max_file_uploads = 10
+max_execution_time = 120

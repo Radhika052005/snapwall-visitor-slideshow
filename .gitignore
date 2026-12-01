@@ -1,0 +1,8 @@
+# Prevent committing local secrets, OS artifacts, and visitor photo uploads
+.env
+*.log
+uploads/photos/*
+!uploads/photos/.gitkeep
+!uploads/photos/.htaccess
+.DS_Store
+Thumbs.db
